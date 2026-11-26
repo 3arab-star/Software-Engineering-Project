@@ -1,0 +1,433 @@
+<mxfile host="65bd71144e">
+    <diagram id="level1-container" name="Level 1 - Container Diagram">
+        <mxGraphModel dx="1410" dy="596" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1450" background="#101418" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="system_boundary" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#D7E0E8;strokeWidth=2;fontColor=#FFFFFF;verticalAlign=top;align=left;spacingLeft=18;spacingTop=12;fontSize=16;fontStyle=1;" value="«system»" vertex="1">
+                    <mxGeometry height="1190" width="1420" x="220" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="diagram_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=18;align=left;verticalAlign=middle;" value="&lt;b&gt;Alamein Hospital – Patient-Centered Care Quality Improvement Platform&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;LEVEL 1 – CONTAINER DIAGRAM • 12 Services&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="70" width="1000" x="220" y="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Patient Account Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: PatientAccountService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: None shown&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="300" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="s1_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="294" y="236" as="geometry"/>
+                </mxCell>
+                <mxCell id="s1_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="275" y="236" as="geometry"/>
+                </mxCell>
+                <mxCell id="s1_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="654" y="236" as="geometry"/>
+                </mxCell>
+                <mxCell id="s1_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="660" y="229" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Authentication Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: AuthenticationService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: PatientAccountService&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="300" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="294" y="506" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="275" y="506" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="654" y="506" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="660" y="499" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Reception Workflow Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: ReceptionWorkflowService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: PatientProfileService • TerminalCoordinationService • QueueService&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="300" y="710" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="294" y="776" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="275" y="776" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="654" y="776" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="660" y="769" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Terminal Coordination Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: TerminalCoordinationService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: None shown&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="750" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="744" y="506" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="725" y="506" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1104" y="506" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="1110" y="499" as="geometry"/>
+                </mxCell>
+                <mxCell id="s5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Patient Profile Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: PatientProfileService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: PatientAccountService&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="750" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="s5_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="744" y="236" as="geometry"/>
+                </mxCell>
+                <mxCell id="s5_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="725" y="236" as="geometry"/>
+                </mxCell>
+                <mxCell id="s5_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1104" y="236" as="geometry"/>
+                </mxCell>
+                <mxCell id="s5_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="1110" y="229" as="geometry"/>
+                </mxCell>
+                <mxCell id="s6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Queue Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: QueueService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: Audio-Visual Display System&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="750" y="710" as="geometry"/>
+                </mxCell>
+                <mxCell id="s6_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="744" y="776" as="geometry"/>
+                </mxCell>
+                <mxCell id="s6_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="725" y="776" as="geometry"/>
+                </mxCell>
+                <mxCell id="s6_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1104" y="776" as="geometry"/>
+                </mxCell>
+                <mxCell id="s6_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="1110" y="769" as="geometry"/>
+                </mxCell>
+                <mxCell id="s7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Clinic Attendance Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: ClinicAttendanceService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: QueueService&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="300" y="980" as="geometry"/>
+                </mxCell>
+                <mxCell id="s7_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="294" y="1046" as="geometry"/>
+                </mxCell>
+                <mxCell id="s7_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="275" y="1046" as="geometry"/>
+                </mxCell>
+                <mxCell id="s7_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="654" y="1046" as="geometry"/>
+                </mxCell>
+                <mxCell id="s7_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="660" y="1039" as="geometry"/>
+                </mxCell>
+                <mxCell id="s8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Payment Transaction Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: PaymentService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: QueueService&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="750" y="980" as="geometry"/>
+                </mxCell>
+                <mxCell id="s8_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="744" y="1046" as="geometry"/>
+                </mxCell>
+                <mxCell id="s8_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="725" y="1046" as="geometry"/>
+                </mxCell>
+                <mxCell id="s8_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1104" y="1046" as="geometry"/>
+                </mxCell>
+                <mxCell id="s8_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="1110" y="1039" as="geometry"/>
+                </mxCell>
+                <mxCell id="s9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Consultation Summary Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: ConsultationSummaryService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: PatientProfileService • EHR Database&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="1200" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="s9_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1194" y="236" as="geometry"/>
+                </mxCell>
+                <mxCell id="s9_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1175" y="236" as="geometry"/>
+                </mxCell>
+                <mxCell id="s9_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1554" y="236" as="geometry"/>
+                </mxCell>
+                <mxCell id="s9_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="1560" y="229" as="geometry"/>
+                </mxCell>
+                <mxCell id="s10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Patient Feedback Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: PatientFeedbackService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: PatientProfileService&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="1200" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="s10_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1194" y="506" as="geometry"/>
+                </mxCell>
+                <mxCell id="s10_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1175" y="506" as="geometry"/>
+                </mxCell>
+                <mxCell id="s10_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1554" y="506" as="geometry"/>
+                </mxCell>
+                <mxCell id="s10_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="1560" y="499" as="geometry"/>
+                </mxCell>
+                <mxCell id="s11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Patient Complaint Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: PatientComplaintService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: PatientProfileService&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="1200" y="710" as="geometry"/>
+                </mxCell>
+                <mxCell id="s11_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1194" y="776" as="geometry"/>
+                </mxCell>
+                <mxCell id="s11_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1175" y="776" as="geometry"/>
+                </mxCell>
+                <mxCell id="s11_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1554" y="776" as="geometry"/>
+                </mxCell>
+                <mxCell id="s11_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="1560" y="769" as="geometry"/>
+                </mxCell>
+                <mxCell id="s12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1D2935;strokeColor=#7FA6C9;strokeWidth=1.5;fontColor=#F4F7FA;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=12;spacingTop=10;fontSize=14;shadow=0;" value="&lt;b&gt;Quality Improvement Management&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#9EC5E8&quot; style=&quot;font-size:11px&quot;&gt;Provides: QualityImprovementService&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#D3DEE8&quot; style=&quot;font-size:10px&quot;&gt;Requires: PatientFeedbackService • PatientComplaintService&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="145" width="360" x="1200" y="980" as="geometry"/>
+                </mxCell>
+                <mxCell id="s12_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1194" y="1046" as="geometry"/>
+                </mxCell>
+                <mxCell id="s12_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1175" y="1046" as="geometry"/>
+                </mxCell>
+                <mxCell id="s12_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1554" y="1046" as="geometry"/>
+                </mxCell>
+                <mxCell id="s12_socket" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="1560" y="1039" as="geometry"/>
+                </mxCell>
+                <mxCell id="s1_provided_stem" edge="1" parent="1" source="s1_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s1_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_provided_stem" edge="1" parent="1" source="s2_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s2_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3_provided_stem" edge="1" parent="1" source="s3_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s3_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_provided_stem" edge="1" parent="1" source="s4_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s4_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="s5_provided_stem" edge="1" parent="1" source="s5_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s5_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="s6_provided_stem" edge="1" parent="1" source="s6_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s6_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="s7_provided_stem" edge="1" parent="1" source="s7_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s7_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="s8_provided_stem" edge="1" parent="1" source="s8_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s8_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="s9_provided_stem" edge="1" parent="1" source="s9_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s9_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="s10_provided_stem" edge="1" parent="1" source="s10_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s10_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="s11_provided_stem" edge="1" parent="1" source="s11_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s11_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="s12_provided_stem" edge="1" parent="1" source="s12_lolli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s12_p" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_patient" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#101418;strokeColor=#E8EEF4;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" value="Patient" vertex="1">
+                    <mxGeometry height="85" width="70" x="80" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="bp_patient" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="214" y="229" as="geometry"/>
+                </mxCell>
+                <mxCell id="bl_patient" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="190" y="229" as="geometry"/>
+                </mxCell>
+                <mxCell id="blabel_patient" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#D3DEE8;fontSize=11;align=left;verticalAlign=middle;" value="IPatientAccess" vertex="1">
+                    <mxGeometry height="18" width="140" x="232" y="211" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_port_stem_patient" edge="1" parent="1" source="bl_patient" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E5EAF0;strokeWidth=1.4;endArrow=none;startArrow=none;fontColor=#FFFFFF;fontSize=10;labelBackgroundColor=#101418;" target="bp_patient" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_patient" edge="1" parent="1" source="a_patient" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E5EAF0;strokeWidth=1.4;endArrow=none;startArrow=none;fontColor=#FFFFFF;fontSize=10;labelBackgroundColor=#101418;" target="bl_patient" value="Patient access">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="boundary_patient" edge="1" parent="1" source="bp_patient" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s1_lolli" value="internal service binding">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#101418;strokeColor=#E8EEF4;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" value="Admin" vertex="1">
+                    <mxGeometry height="85" width="70" x="80" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="bp_admin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="214" y="499" as="geometry"/>
+                </mxCell>
+                <mxCell id="bl_admin" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="190" y="499" as="geometry"/>
+                </mxCell>
+                <mxCell id="blabel_admin" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#D3DEE8;fontSize=11;align=left;verticalAlign=middle;" value="IAdminAccess" vertex="1">
+                    <mxGeometry height="18" width="140" x="232" y="481" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_port_stem_admin" edge="1" parent="1" source="bl_admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E5EAF0;strokeWidth=1.4;endArrow=none;startArrow=none;fontColor=#FFFFFF;fontSize=10;labelBackgroundColor=#101418;" target="bp_admin" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_admin" edge="1" parent="1" source="a_admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E5EAF0;strokeWidth=1.4;endArrow=none;startArrow=none;fontColor=#FFFFFF;fontSize=10;labelBackgroundColor=#101418;" target="bl_admin" value="Admin access">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="boundary_admin" edge="1" parent="1" source="bp_admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s2_lolli" value="internal service binding">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_reception" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#101418;strokeColor=#E8EEF4;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" value="Receptionist" vertex="1">
+                    <mxGeometry height="85" width="70" x="80" y="750" as="geometry"/>
+                </mxCell>
+                <mxCell id="bp_reception" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="214" y="769" as="geometry"/>
+                </mxCell>
+                <mxCell id="bl_reception" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="190" y="769" as="geometry"/>
+                </mxCell>
+                <mxCell id="blabel_reception" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#D3DEE8;fontSize=11;align=left;verticalAlign=middle;" value="IReceptionAccess" vertex="1">
+                    <mxGeometry height="18" width="140" x="232" y="751" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_port_stem_reception" edge="1" parent="1" source="bl_reception" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E5EAF0;strokeWidth=1.4;endArrow=none;startArrow=none;fontColor=#FFFFFF;fontSize=10;labelBackgroundColor=#101418;" target="bp_reception" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_reception" edge="1" parent="1" source="a_reception" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E5EAF0;strokeWidth=1.4;endArrow=none;startArrow=none;fontColor=#FFFFFF;fontSize=10;labelBackgroundColor=#101418;" target="bl_reception" value="Receptionist access">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="boundary_reception" edge="1" parent="1" source="bp_reception" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s3_lolli" value="internal service binding">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_doctor" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#101418;strokeColor=#E8EEF4;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" value="Doctor" vertex="1">
+                    <mxGeometry height="85" width="70" x="80" y="810" as="geometry"/>
+                </mxCell>
+                <mxCell id="bp_doctor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="214" y="829" as="geometry"/>
+                </mxCell>
+                <mxCell id="bl_doctor" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="190" y="829" as="geometry"/>
+                </mxCell>
+                <mxCell id="blabel_doctor" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#D3DEE8;fontSize=11;align=left;verticalAlign=middle;" value="IDoctorAccess" vertex="1">
+                    <mxGeometry height="18" width="140" x="232" y="811" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_port_stem_doctor" edge="1" parent="1" source="bl_doctor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E5EAF0;strokeWidth=1.4;endArrow=none;startArrow=none;fontColor=#FFFFFF;fontSize=10;labelBackgroundColor=#101418;" target="bp_doctor" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_doctor" edge="1" parent="1" source="a_doctor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E5EAF0;strokeWidth=1.4;endArrow=none;startArrow=none;fontColor=#FFFFFF;fontSize=10;labelBackgroundColor=#101418;" target="bl_doctor" value="Doctor access">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="boundary_doctor" edge="1" parent="1" source="bp_doctor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s6_lolli" value="internal service binding">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_manager" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#101418;strokeColor=#E8EEF4;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" value="Department Manager" vertex="1">
+                    <mxGeometry height="85" width="70" x="80" y="1030" as="geometry"/>
+                </mxCell>
+                <mxCell id="bp_manager" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="214" y="1049" as="geometry"/>
+                </mxCell>
+                <mxCell id="bl_manager" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="190" y="1049" as="geometry"/>
+                </mxCell>
+                <mxCell id="blabel_manager" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#D3DEE8;fontSize=11;align=left;verticalAlign=middle;" value="IManagerAccess" vertex="1">
+                    <mxGeometry height="18" width="140" x="232" y="1031" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_port_stem_manager" edge="1" parent="1" source="bl_manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E5EAF0;strokeWidth=1.4;endArrow=none;startArrow=none;fontColor=#FFFFFF;fontSize=10;labelBackgroundColor=#101418;" target="bp_manager" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_manager" edge="1" parent="1" source="a_manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E5EAF0;strokeWidth=1.4;endArrow=none;startArrow=none;fontColor=#FFFFFF;fontSize=10;labelBackgroundColor=#101418;" target="bl_manager" value="Department Manager access">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="boundary_manager" edge="1" parent="1" source="bp_manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s12_lolli" value="internal service binding">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehr_external" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#18232D;strokeColor=#E2B36F;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=13;fontStyle=1;" value="«external»&lt;br&gt;&lt;b&gt;EHR Database&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="85" width="145" x="1735" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehr_port" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1729" y="226" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehr_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1709" y="226" as="geometry"/>
+                </mxCell>
+                <mxCell id="av_external" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#18232D;strokeColor=#E2B36F;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=13;fontStyle=1;" value="«external»&lt;br&gt;&lt;b&gt;Audio-Visual&lt;br&gt;Display System&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="100" width="145" x="1735" y="735" as="geometry"/>
+                </mxCell>
+                <mxCell id="av_port" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1729" y="779" as="geometry"/>
+                </mxCell>
+                <mxCell id="av_lolli" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#101418;strokeColor=#F4F7FA;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1709" y="779" as="geometry"/>
+                </mxCell>
+                <mxCell id="bp_ehr" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1634" y="226" as="geometry"/>
+                </mxCell>
+                <mxCell id="bs_ehr" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="1640" y="214" as="geometry"/>
+                </mxCell>
+                <mxCell id="bp_av" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#F4F7FA;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="12" width="12" x="1634" y="779" as="geometry"/>
+                </mxCell>
+                <mxCell id="bs_av" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#F4F7FA;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="⊂" vertex="1">
+                    <mxGeometry height="24" width="20" x="1640" y="767" as="geometry"/>
+                </mxCell>
+                <mxCell id="label_ehr_boundary" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#D3DEE8;fontSize=11;align=left;verticalAlign=middle;" value="IEHR" vertex="1">
+                    <mxGeometry height="18" width="55" x="1570" y="203" as="geometry"/>
+                </mxCell>
+                <mxCell id="label_av_boundary" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#D3DEE8;fontSize=11;align=left;verticalAlign=middle;" value="IQueueDisplay" vertex="1">
+                    <mxGeometry height="18" width="115" x="1510" y="756" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehr_ext_port_line" edge="1" parent="1" source="ehr_port" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E2B36F;strokeWidth=1.6;endArrow=none;startArrow=none;fontColor=#F5D9AA;fontSize=10;labelBackgroundColor=#101418;" target="ehr_lolli" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="av_ext_port_line" edge="1" parent="1" source="av_port" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E2B36F;strokeWidth=1.6;endArrow=none;startArrow=none;fontColor=#F5D9AA;fontSize=10;labelBackgroundColor=#101418;" target="av_lolli" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_ehr" edge="1" parent="1" source="bs_ehr" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E2B36F;strokeWidth=1.6;endArrow=none;startArrow=none;fontColor=#F5D9AA;fontSize=10;labelBackgroundColor=#101418;" target="ehr_lolli" value="EHR integration">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_av" edge="1" parent="1" source="bs_av" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E2B36F;strokeWidth=1.6;endArrow=none;startArrow=none;fontColor=#F5D9AA;fontSize=10;labelBackgroundColor=#101418;" target="av_lolli" value="Queue call / display">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehr_internal" edge="1" parent="1" source="s9_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="bp_ehr" value="medical record storage / retrieval">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="av_internal" edge="1" parent="1" source="s6_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="bp_av" value="patient calling">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_1" edge="1" parent="1" source="s2_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s1_lolli" value="Account credentials / role data">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_2" edge="1" parent="1" source="s5_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s1_lolli" value="Patient account data">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_3" edge="1" parent="1" source="s3_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s5_lolli" value="Patient profile lookup">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_4" edge="1" parent="1" source="s3_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s4_lolli" value="Terminal coordination">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_5" edge="1" parent="1" source="s3_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s6_lolli" value="Walk-in queue registration">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_6" edge="1" parent="1" source="s7_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s6_lolli" value="Queue status updates">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_7" edge="1" parent="1" source="s8_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s6_lolli" value="Ticket and queue details">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_8" edge="1" parent="1" source="s9_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s5_lolli" value="Patient profile reference">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_9" edge="1" parent="1" source="s10_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s5_lolli" value="Patient profile / identity">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_10" edge="1" parent="1" source="s11_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s5_lolli" value="Patient profile / identity">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_11" edge="1" parent="1" source="s12_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s10_lolli" value="Feedback insights">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="int_12" edge="1" parent="1" source="s12_r" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9BB6CE;strokeWidth=1.5;endArrow=none;startArrow=none;fontColor=#D8E3ED;fontSize=10;labelBackgroundColor=#101418;" target="s11_lolli" value="Complaint insights">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#18232D;strokeColor=#52697F;fontColor=#E7EEF5;fontSize=11;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;NOTATION&lt;/b&gt;&lt;br&gt;■ Port on a component boundary&lt;br&gt;○ Provided interface (lollipop)&lt;br&gt;⊂ Required interface (socket)&lt;br&gt;— Assembly connector between required and provided interfaces" vertex="1">
+                    <mxGeometry height="180" width="200" x="1680" y="930" as="geometry"/>
+                </mxCell>
+                <mxCell id="note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#17212B;strokeColor=#52697F;fontColor=#CFD9E3;fontSize=10;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;Design note&lt;/b&gt;&lt;br&gt;12 service names and provided Java-like interface names follow the uploaded Subsystem Design document (Section 3.1.1–3.1.2). Required links show the main service dependencies inferred from the listed functions and project interfaces." vertex="1">
+                    <mxGeometry height="95" width="1250" x="300" y="1160" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
